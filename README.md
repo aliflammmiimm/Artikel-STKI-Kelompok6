@@ -1,4 +1,4 @@
-# Pengaruh Normalisasi Kata Tidak Baku terhadap Kinerja dan Efisiensi NB, SVM, dan LR pada Klasifikasi Sentimen Ulasan Aplikasi Layanan Publik
+# Pengaruh Normalisasi Kata Tidak Baku Terhadap Kinerja dan Efisiensi Klasifikasi Sentimen Ulasan Aplikasi Layanan Publik
 
 Repositori ini berisi notebook eksperimen untuk artikel UAS mata kuliah Sistem Temu Kembali Informasi (STKI), Universitas Negeri Makassar. Dosen pengampu: Muhammad Fadhlullah Khalilullah Taqwal Qulub. Artikel ditulis mengikuti template jurnal JEPIN.
 
